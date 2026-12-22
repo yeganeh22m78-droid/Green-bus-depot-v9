@@ -1,6 +1,6 @@
 # Green Bus Depot Planner
 
-#by yeganeh maleki
+
 A desktop app for electric buses, with four connected parts:
 
 1. **Drive a bus:** a simulation of one trip, second by second. It shows how
@@ -261,6 +261,7 @@ Tampere. The app shows the simulated and the measured values together.
 - Choose parking places, so that no bus has to be moved in the morning
 - A battery store at the depot, for example from used bus batteries
 - Replay past nights with real prices and compare the decisions
+-worked done by : yeganeh maleki
 
 This is a student project. It was inspired by distributed EV charging systems
 and is not connected to
