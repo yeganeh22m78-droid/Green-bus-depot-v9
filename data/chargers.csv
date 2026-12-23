@@ -1,0 +1,5 @@
+name,latitude,longitude,kw,for_buses,note
+Metsä-Pietilä bus depot,60.96783,25.59713,240,yes,Kempower system for electric buses
+ABC Renkomäki,60.93493,25.63431,400,no,Public ABC-lataus station
+ABC Prisma Laune,60.95969,25.65495,50,no,Public ABC-lataus station. Power not confirmed
+Kauppakeskus Maili,60.96360,25.65630,44,no,Public. One report says out of service
